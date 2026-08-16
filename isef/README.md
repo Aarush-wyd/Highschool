@@ -29,6 +29,11 @@ python3 isef/scripts/explore.py search --year 2025 --category "Robotics"
 python3 isef/scripts/explore.py stats --country "United States" --winners-only
 ```
 
+## Notes
+
+- Award fields are empty for **2020** and **2025** in the upstream scrape (projects are still present).
+- Abstracts are not included here; use the official abstract pages for full write-ups.
+
 ## Source
 
 - Official browse/search: [Society for Science Abstract Search](https://abstracts.societyforscience.org/)
