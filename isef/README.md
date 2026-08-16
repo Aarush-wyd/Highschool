@@ -29,6 +29,13 @@ python3 isef/scripts/explore.py search --year 2025 --category "Robotics"
 python3 isef/scripts/explore.py stats --country "United States" --winners-only
 ```
 
+## Planned project
+
+Joint 5′UTR + CDS co-design for therapeutic mRNA expression (fully in silico):
+
+- [`projects/utrcds-forge/ONE_PAGER.md`](./projects/utrcds-forge/ONE_PAGER.md)
+- [`projects/utrcds-forge/PROJECT_BRIEF.md`](./projects/utrcds-forge/PROJECT_BRIEF.md)
+
 ## Notes
 
 - Award fields are empty for **2020** and **2025** in the upstream scrape (projects are still present).
