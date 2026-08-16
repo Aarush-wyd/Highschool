@@ -1,0 +1,385 @@
+{
+  "source": {
+    "name": "Society for Science ISEF Abstract Search",
+    "url": "https://abstracts.societyforscience.org/",
+    "compiled_via": "https://github.com/funnymonke0/simple-isef-scraper",
+    "note": "Project metadata belongs to Society for Science. This repo redistributes a cleaned public scrape for research/education."
+  },
+  "generated_for": "Highschool achievements / ISEF project research",
+  "totals": {
+    "projects": 17565,
+    "winners": 5230,
+    "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "categories": 27,
+    "countries": 91
+  },
+  "projects_by_year": {
+    "2014": 1394,
+    "2015": 1347,
+    "2016": 1371,
+    "2017": 1403,
+    "2018": 1390,
+    "2019": 1426,
+    "2020": 1027,
+    "2021": 1452,
+    "2022": 1400,
+    "2023": 1316,
+    "2024": 1345,
+    "2025": 1328,
+    "2026": 1366
+  },
+  "winners_by_year": {
+    "2014": 347,
+    "2015": 339,
+    "2016": 360,
+    "2017": 538,
+    "2018": 508,
+    "2019": 508,
+    "2021": 540,
+    "2022": 501,
+    "2023": 536,
+    "2024": 513,
+    "2026": 540
+  },
+  "projects_by_category": {
+    "Unspecified": 2049,
+    "Biomedical Engineering": 959,
+    "Earth and Environmental Sciences": 937,
+    "Environmental Engineering": 923,
+    "Biomedical and Health Sciences": 895,
+    "Physics and Astronomy": 812,
+    "Translational Medical Science": 802,
+    "Robotics and Intelligent Machines": 770,
+    "Chemistry": 740,
+    "Computational Biology and Bioinformatics": 737,
+    "Materials Science": 731,
+    "Plant Sciences": 710,
+    "Microbiology": 651,
+    "Systems Software": 643,
+    "Behavioral and Social Sciences": 640,
+    "Mathematics": 602,
+    "Animal Sciences": 592,
+    "Embedded Systems": 514,
+    "Cellular and Molecular Biology": 501,
+    "Energy: Sustainable Materials and Design": 499,
+    "Engineering Mechanics": 488,
+    "Biochemistry": 441,
+    "Engineering Technology: Statics & Dynamics": 337,
+    "Energy: Chemical": 259,
+    "Energy: Physical": 211,
+    "Technology Enhances the Arts": 61,
+    "Software Design": 61
+  },
+  "winners_by_category": {
+    "Unspecified": 569,
+    "Earth and Environmental Sciences": 309,
+    "Biomedical Engineering": 297,
+    "Environmental Engineering": 290,
+    "Robotics and Intelligent Machines": 262,
+    "Physics and Astronomy": 246,
+    "Chemistry": 243,
+    "Mathematics": 225,
+    "Translational Medical Science": 224,
+    "Behavioral and Social Sciences": 223,
+    "Biomedical and Health Sciences": 222,
+    "Systems Software": 219,
+    "Computational Biology and Bioinformatics": 214,
+    "Microbiology": 179,
+    "Plant Sciences": 176,
+    "Embedded Systems": 175,
+    "Animal Sciences": 163,
+    "Energy: Sustainable Materials and Design": 152,
+    "Materials Science": 144,
+    "Engineering Mechanics": 143,
+    "Cellular and Molecular Biology": 142,
+    "Biochemistry": 111,
+    "Engineering Technology: Statics & Dynamics": 105,
+    "Energy: Chemical": 72,
+    "Energy: Physical": 66,
+    "Software Design": 45,
+    "Technology Enhances the Arts": 14
+  },
+  "top_countries": [
+    [
+      "United States of America",
+      11705
+    ],
+    [
+      "China",
+      379
+    ],
+    [
+      "Puerto Rico",
+      369
+    ],
+    [
+      "Saudi Arabia",
+      345
+    ],
+    [
+      "South Korea",
+      294
+    ],
+    [
+      "Brazil",
+      243
+    ],
+    [
+      "India",
+      234
+    ],
+    [
+      "Russian Federation",
+      192
+    ],
+    [
+      "Canada",
+      189
+    ],
+    [
+      "Japan",
+      182
+    ],
+    [
+      "Thailand",
+      173
+    ],
+    [
+      "Jordan",
+      157
+    ],
+    [
+      "Turkey",
+      156
+    ],
+    [
+      "Egypt",
+      146
+    ],
+    [
+      "Australia",
+      142
+    ],
+    [
+      "Germany",
+      108
+    ],
+    [
+      "Viet Nam",
+      91
+    ],
+    [
+      "Malaysia",
+      89
+    ],
+    [
+      "Mexico",
+      82
+    ],
+    [
+      "South Africa",
+      82
+    ],
+    [
+      "Taiwan",
+      80
+    ],
+    [
+      "Czech Republic",
+      73
+    ],
+    [
+      "Singapore",
+      72
+    ],
+    [
+      "Qatar",
+      71
+    ],
+    [
+      "China, Hong Kong Special Administrative Region",
+      68
+    ]
+  ],
+  "top_award_labels": [
+    [
+      "Fourth Award of $500",
+      1048
+    ],
+    [
+      "Third Award of $1,000",
+      748
+    ],
+    [
+      "Second Award of $2,000",
+      405
+    ],
+    [
+      "Fourth Award of $600",
+      104
+    ],
+    [
+      "First Award of $5,000",
+      87
+    ],
+    [
+      "Third Award of $1,200",
+      80
+    ],
+    [
+      "University of Arizona: Renewal Tuition Scholarship",
+      50
+    ],
+    [
+      "Second Award of $2,400",
+      49
+    ],
+    [
+      "Second Award of $1,500",
+      39
+    ],
+    [
+      "Air Force Research Laboratory on behalf of the United States Air Force: Glass trophy and USAF medal for each recipientAi",
+      37
+    ],
+    [
+      "King Abdulaziz &amphis Companions Foundation for Giftedness and Creativity: Full Scholarship from King Fahd University o",
+      31
+    ],
+    [
+      "Oracle Academy: Award of $5,000 for outstanding project in the systems software category.",
+      29
+    ],
+    [
+      "Arizona State University: For the project that applies computer science to further inquiry in a field other than compute",
+      28
+    ],
+    [
+      "Arizona State University: Arizona State University Intel ISEF Scholarship",
+      28
+    ],
+    [
+      "Air Force Research Laboratory on behalf of the United States Air Force: First Award of $750 in each Intel ISEF Category",
+      28
+    ],
+    [
+      "Patent and Trademark Office Society: Second Award of $500",
+      24
+    ],
+    [
+      "Intel ISEF Best of Category Award of $5,000First Award of $5,000",
+      23
+    ],
+    [
+      "China Association for Science and Technology (CAST): Award of $1,200",
+      22
+    ],
+    [
+      "University of Arizona: Tuition Scholarship Award",
+      19
+    ],
+    [
+      "Association for the Advancement of Artificial Intelligence: AAAI Student Memberships for each finalist that is part of t",
+      18
+    ],
+    [
+      "American Psychological Association: Certificate of Honorable Mention",
+      17
+    ],
+    [
+      "Florida Institute of Technology: Full Tuition Presidential Scholarship",
+      17
+    ],
+    [
+      "American Statistical Association: Certificate of Honorable Mention",
+      17
+    ],
+    [
+      "American Mathematical Society: Honorable Mention and One-Year Membership to AMS (for 5 projects with up to 3 team member",
+      16
+    ],
+    [
+      "Central Intelligence Agency: First Award: $1000 award",
+      15
+    ],
+    [
+      "NC State College of Engineering: Scholarship to attend NC State Engineering Summer Camp",
+      14
+    ],
+    [
+      "Qatar Foundation, Research &ampDevelopment: Award of $1,000",
+      13
+    ],
+    [
+      "International Council on Systems Engineering - INCOSE: Certificate of Honorable Mention",
+      13
+    ],
+    [
+      "American Psychological Association: Third Award of $500",
+      12
+    ],
+    [
+      "Serving Society Through Science: Second Award of $500",
+      12
+    ],
+    [
+      "Air Force Research Laboratory on behalf of the United States Air Force: First Award of $750 in each Regeneron ISEF Categ",
+      12
+    ],
+    [
+      "University of Texas at Dallas: Back-up scholarship recipients",
+      12
+    ],
+    [
+      "NASA: Second Award of $750",
+      11
+    ],
+    [
+      "Arizona State University: Arizona State University ISEF Scholarship (valued at up to $52,000 each)",
+      11
+    ],
+    [
+      "Arizona State University: Arizona State University ISEF Scholarship (valued at up to $52,000 each)University of Arizona:",
+      11
+    ],
+    [
+      "Missouri University of Science and Technology: Summer Camp scholarships (camp tuition and travel expenses, valued at up ",
+      11
+    ],
+    [
+      "Office of Naval Research on behalf of the United States Navy and Marine Corps: The Chief of Naval Research Scholarship A",
+      10
+    ],
+    [
+      "International Council on Systems Engineering - INCOSE: Certificate of Honorable Mention, a 1-year free student membershi",
+      10
+    ],
+    [
+      "King Abdulaziz &amphis Companions Foundation for Giftedness and Creativity: NOT TO BE READ -- $200 cash prize for each E",
+      10
+    ],
+    [
+      "American Psychological Association: Complimentary student affiliate membershipsAmerican Psychological Association: Third",
+      10
+    ]
+  ],
+  "files": {
+    "projects_csv": "isef/data/projects.csv",
+    "winners_csv": "isef/data/winners.csv",
+    "recent_winners_json": "isef/data/recent_winners.json"
+  }
+}
